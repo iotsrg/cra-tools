@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cra-tools"
+version = "0.1.0"
+description = "EU Cyber Resilience Act testing tools"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "CC0-1.0" }
+authors = [{ name = "Veerababu (Mr-IoT)" }]
+
+[project.scripts]
+cra = "cra.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cra = ["data/*.json"]
