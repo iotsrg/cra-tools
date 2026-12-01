@@ -21,7 +21,7 @@ A product with digital elements is hardware or software (and any remote processi
 
 ## Say this every time
 
-As of mid-2026 no CRA harmonised standard is cited in the Official Journal yet (M/606, EN 40000 series, expected H2 2026). Until one is, the "Class I self-assess with a standard" path is not usable in practice, so Class I effectively needs a notified body today. Check current citations before relying on this.
+As of late 2026 no CRA harmonised standard is cited in the Official Journal yet. EN 40000-1-1 and -1-2 reached formal approval around October 2026 (ratification scheduled 2 November 2026); EN 40000-1-3 (vulnerability handling) is still a draft. Until a standard is cited, the "Class I self-assess with a standard" path is not usable in practice, so Class I effectively needs a notified body today. Check current Official Journal citations before relying on this.
 
 ## Watch for
 
