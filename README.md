@@ -22,6 +22,7 @@ cra check /path/to/rootfs --sbom sbom.json --output report.json
 
 | Check | Annex I | Looks for |
 |---|---|---|
+| known-vuln | Part I (2)(a) | delegated to Grype / OSV-Scanner (see Notes) |
 | elf-hardening | Part I (2)(k) | NX, PIE, stack canary, RELRO on every ELF |
 | secrets | Part I (2)(e) | private keys, hardcoded tokens |
 | default-accounts | Part I (2)(b) | empty or non-hashed passwords |

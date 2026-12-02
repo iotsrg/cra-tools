@@ -21,7 +21,7 @@ Use `cra check <rootfs>` if available. Otherwise do the same checks by hand:
 - Secrets (Part I 2e): private keys, hardcoded tokens.
 - Accounts (Part I 2b): empty or non-hashed passwords in /etc/passwd, /etc/shadow.
 - Services (Part I 2j): telnetd/ftpd present or autostarted.
-- Known vulns (Part I 1): SBOM components against OSV.
+- Known vulns (Part I 2a): SBOM components against OSV.
 - Secure update (Part I 2c) and CVD contact (Part II 5): manual, note the procedure.
 
 ## Rules

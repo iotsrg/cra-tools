@@ -30,7 +30,7 @@ Turn a confirmed finding into a disclosure package. Only confirmed findings, rep
 
 ## Article 14 context
 
-The manufacturer, not the reporter, notifies through the ENISA Single Reporting Platform (live since 11 September 2026, portal.cra-srp.enisa.europa.eu) for actively exploited vulns: 24h early warning, 72h notification, 14 days for the final report. One submission reaches the coordinating CSIRT and ENISA. Anyone may report voluntarily with no added obligation (Article 15, planned for a later SRP phase). This duty applies from 11 September 2026.
+The manufacturer, not the reporter, notifies through the ENISA Single Reporting Platform (live since 11 September 2026, portal.cra-srp.enisa.europa.eu) for actively exploited vulns: 24h early warning, 72h notification, final report within 14 days after a fix or mitigation is available. One submission reaches the coordinating CSIRT and ENISA. Anyone may report voluntarily with no added obligation (Article 15, planned for a later SRP phase). This duty applies from 11 September 2026.
 
 ## Rules
 
